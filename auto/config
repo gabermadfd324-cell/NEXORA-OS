@@ -1,0 +1,18 @@
+#!/bin/sh
+set -e
+
+lb config noauto \
+  --mode debian \
+  --architectures amd64 \
+  --distribution bookworm \
+  --archive-areas "main contrib non-free non-free-firmware" \
+  --binary-images iso-hybrid \
+  --debian-installer false \
+  --bootappend-live "boot=live components username=nexora hostname=nexora" \
+  --linux-flavours amd64 \
+  --apt-recommends true \
+  --memtest none \
+  --iso-application "NEXORA OS" \
+  --iso-publisher "NEXORA OS Project" \
+  --iso-volume "NEXORA_OS" \
+  "${@}"
