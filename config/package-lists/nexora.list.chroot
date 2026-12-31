@@ -1,0 +1,36 @@
+# Desktop
+task-xfce-desktop
+lightdm
+lightdm-gtk-greeter
+network-manager-gnome
+network-manager
+sudo
+dbus-x11
+ 정책
+# Browser and common utilities
+firefox-esr
+thunar
+file-roller
+mousepad
+xfce4-terminal
+xfce4-goodies
+pavucontrol
+pipewire
+wireplumber
+alsa-utils
+# Graphics and gaming helpers
+mesa-utils
+vulkan-tools
+gamemode
+mangohud
+lutris
+# Firmware and hardware support
+firmware-linux
+firmware-linux-nonfree
+firmware-misc-nonfree
+firmware-iwlwifi
+firmware-realtek
+# Live system
+live-boot
+live-config
+live-config-systemd
